@@ -1,0 +1,1106 @@
+{
+  "meta": {
+    "week_end": "2026-12-04",
+    "generated_at": "2026-12-05T20:10:11",
+    "spx_week_return": -0.01,
+    "vix_close": 21.67,
+    "y10_close": 5.02,
+    "y10_change_bps": 9.0,
+    "aggregate_score": 0
+  },
+  "indices": [
+    {
+      "ticker": "^GSPC",
+      "name": "S&P 500",
+      "week_return": -0.01,
+      "close": 7297.07,
+      "daily_pattern": "+·+-"
+    },
+    {
+      "ticker": "^IXIC",
+      "name": "Nasdaq Composite",
+      "week_return": 0.24,
+      "close": 24186.78,
+      "daily_pattern": "+-+-"
+    },
+    {
+      "ticker": "^DJI",
+      "name": "Dow Jones Industrial",
+      "week_return": -0.03,
+      "close": 50760.79,
+      "daily_pattern": "++--"
+    },
+    {
+      "ticker": "^RUT",
+      "name": "Russell 2000",
+      "week_return": 0.82,
+      "close": 2772.91,
+      "daily_pattern": "++--"
+    }
+  ],
+  "sector_rotation": {
+    "sectors": [
+      {
+        "etf": "XLI",
+        "name": "Industriales",
+        "week_return": 3.07
+      },
+      {
+        "etf": "XLE",
+        "name": "Energía",
+        "week_return": 2.01
+      },
+      {
+        "etf": "XLU",
+        "name": "Servicios públicos",
+        "week_return": 1.55
+      },
+      {
+        "etf": "XLB",
+        "name": "Materiales",
+        "week_return": 0.84
+      },
+      {
+        "etf": "XLV",
+        "name": "Salud",
+        "week_return": 0.64
+      },
+      {
+        "etf": "XLC",
+        "name": "Comunicaciones",
+        "week_return": 0.51
+      },
+      {
+        "etf": "XLRE",
+        "name": "Inmobiliario",
+        "week_return": 0.5
+      },
+      {
+        "etf": "XLK",
+        "name": "Tecnología",
+        "week_return": 0.41
+      },
+      {
+        "etf": "XLY",
+        "name": "Consumo discrecional",
+        "week_return": -0.02
+      },
+      {
+        "etf": "XLP",
+        "name": "Consumo básico",
+        "week_return": -0.06
+      },
+      {
+        "etf": "XLF",
+        "name": "Financieros",
+        "week_return": -1.24
+      }
+    ],
+    "n_positive": 8,
+    "n_total": 11,
+    "cyclical_minus_defensive": 0.19
+  },
+  "breadth": {
+    "up": 284,
+    "down": 209,
+    "flat": 7,
+    "pct_positive": 57.0,
+    "mean_company_return": 0.92,
+    "median_company_return": 0.58,
+    "mean_daily_breadth": 56.0,
+    "above_ema50": 317,
+    "above_ema50_pct": 63.0,
+    "above_ema200": 312,
+    "above_ema200_pct": 62.0,
+    "n_total": 500
+  },
+  "histogram": [
+    {
+      "bucket": "< -5%",
+      "count": 39
+    },
+    {
+      "bucket": "-5% a -2%",
+      "count": 73
+    },
+    {
+      "bucket": "-2% a 0%",
+      "count": 98
+    },
+    {
+      "bucket": "0% a +2%",
+      "count": 117
+    },
+    {
+      "bucket": "+2% a +5%",
+      "count": 105
+    },
+    {
+      "bucket": "> +5%",
+      "count": 68
+    }
+  ],
+  "winners_losers": {
+    "winners": [
+      {
+        "ticker": "BE",
+        "name": "Bloom Energy",
+        "sector": "Industrials",
+        "return": 32.2
+      },
+      {
+        "ticker": "FTNT",
+        "name": "Fortinet",
+        "sector": "Information Technology",
+        "return": 27.8
+      },
+      {
+        "ticker": "PANW",
+        "name": "Palo Alto Networks",
+        "sector": "Information Technology",
+        "return": 27.2
+      },
+      {
+        "ticker": "CRWD",
+        "name": "CrowdStrike",
+        "sector": "Information Technology",
+        "return": 23.1
+      },
+      {
+        "ticker": "FFIV",
+        "name": "F5, Inc.",
+        "sector": "Information Technology",
+        "return": 22.6
+      },
+      {
+        "ticker": "AKAM",
+        "name": "Akamai Technologies",
+        "sector": "Information Technology",
+        "return": 20.1
+      },
+      {
+        "ticker": "SNDK",
+        "name": "Sandisk",
+        "sector": "Information Technology",
+        "return": 20.0
+      },
+      {
+        "ticker": "BIIB",
+        "name": "Biogen",
+        "sector": "Health Care",
+        "return": 14.1
+      },
+      {
+        "ticker": "CSCO",
+        "name": "Cisco",
+        "sector": "Information Technology",
+        "return": 12.8
+      },
+      {
+        "ticker": "PWR",
+        "name": "Quanta Services",
+        "sector": "Industrials",
+        "return": 12.8
+      }
+    ],
+    "losers": [
+      {
+        "ticker": "DXCM",
+        "name": "Dexcom",
+        "sector": "Health Care",
+        "return": -14.8
+      },
+      {
+        "ticker": "COIN",
+        "name": "Coinbase",
+        "sector": "Financials",
+        "return": -14.7
+      },
+      {
+        "ticker": "CPRT",
+        "name": "Copart",
+        "sector": "Industrials",
+        "return": -14.5
+      },
+      {
+        "ticker": "FISV",
+        "name": "Fiserv",
+        "sector": "Financials",
+        "return": -12.2
+      },
+      {
+        "ticker": "LVS",
+        "name": "Las Vegas Sands",
+        "sector": "Consumer Discretionary",
+        "return": -11.6
+      },
+      {
+        "ticker": "HRL",
+        "name": "Hormel Foods",
+        "sector": "Consumer Staples",
+        "return": -10.7
+      },
+      {
+        "ticker": "WSM",
+        "name": "Williams-Sonoma, Inc.",
+        "sector": "Consumer Discretionary",
+        "return": -9.2
+      },
+      {
+        "ticker": "QCOM",
+        "name": "Qualcomm",
+        "sector": "Information Technology",
+        "return": -9.1
+      },
+      {
+        "ticker": "CRM",
+        "name": "Salesforce",
+        "sector": "Information Technology",
+        "return": -9.1
+      },
+      {
+        "ticker": "NOW",
+        "name": "ServiceNow",
+        "sector": "Information Technology",
+        "return": -9.0
+      }
+    ]
+  },
+  "sector_movers": {
+    "Industriales": {
+      "winners": [
+        {
+          "ticker": "BE",
+          "name": "Bloom Energy",
+          "return": 32.2
+        },
+        {
+          "ticker": "PWR",
+          "name": "Quanta Services",
+          "return": 12.8
+        },
+        {
+          "ticker": "URI",
+          "name": "United Rentals",
+          "return": 9.2
+        },
+        {
+          "ticker": "VRT",
+          "name": "Vertiv",
+          "return": 7.2
+        },
+        {
+          "ticker": "GEV",
+          "name": "GE Vernova",
+          "return": 6.8
+        }
+      ],
+      "losers": [
+        {
+          "ticker": "CPRT",
+          "name": "Copart",
+          "return": -14.5
+        },
+        {
+          "ticker": "EFX",
+          "name": "Equifax",
+          "return": -3.6
+        },
+        {
+          "ticker": "BR",
+          "name": "Broadridge Financial Solutions",
+          "return": -3.3
+        },
+        {
+          "ticker": "ROL",
+          "name": "Rollins, Inc.",
+          "return": -3.2
+        },
+        {
+          "ticker": "UBER",
+          "name": "Uber",
+          "return": -3.1
+        }
+      ],
+      "n": 83
+    },
+    "Salud": {
+      "winners": [
+        {
+          "ticker": "BIIB",
+          "name": "Biogen",
+          "return": 14.1
+        },
+        {
+          "ticker": "MRNA",
+          "name": "Moderna",
+          "return": 10.8
+        },
+        {
+          "ticker": "CRL",
+          "name": "Charles River Laboratories",
+          "return": 7.7
+        },
+        {
+          "ticker": "IQV",
+          "name": "IQVIA",
+          "return": 6.3
+        },
+        {
+          "ticker": "BMY",
+          "name": "Bristol Myers Squibb",
+          "return": 6.2
+        }
+      ],
+      "losers": [
+        {
+          "ticker": "DXCM",
+          "name": "Dexcom",
+          "return": -14.8
+        },
+        {
+          "ticker": "UHS",
+          "name": "Universal Health Services",
+          "return": -7.6
+        },
+        {
+          "ticker": "ALGN",
+          "name": "Align Technology",
+          "return": -6.7
+        },
+        {
+          "ticker": "HCA",
+          "name": "HCA Healthcare",
+          "return": -6.1
+        },
+        {
+          "ticker": "SYK",
+          "name": "Stryker Corporation",
+          "return": -5.4
+        }
+      ],
+      "n": 59
+    },
+    "Tecnología": {
+      "winners": [
+        {
+          "ticker": "FTNT",
+          "name": "Fortinet",
+          "return": 27.8
+        },
+        {
+          "ticker": "PANW",
+          "name": "Palo Alto Networks",
+          "return": 27.2
+        },
+        {
+          "ticker": "CRWD",
+          "name": "CrowdStrike",
+          "return": 23.1
+        },
+        {
+          "ticker": "FFIV",
+          "name": "F5, Inc.",
+          "return": 22.6
+        },
+        {
+          "ticker": "AKAM",
+          "name": "Akamai Technologies",
+          "return": 20.1
+        }
+      ],
+      "losers": [
+        {
+          "ticker": "QCOM",
+          "name": "Qualcomm",
+          "return": -9.1
+        },
+        {
+          "ticker": "CRM",
+          "name": "Salesforce",
+          "return": -9.1
+        },
+        {
+          "ticker": "NOW",
+          "name": "ServiceNow",
+          "return": -9.0
+        },
+        {
+          "ticker": "ORCL",
+          "name": "Oracle Corporation",
+          "return": -9.0
+        },
+        {
+          "ticker": "MSFT",
+          "name": "Microsoft",
+          "return": -8.7
+        }
+      ],
+      "n": 75
+    },
+    "Financieros": {
+      "winners": [
+        {
+          "ticker": "CBOE",
+          "name": "Cboe Global Markets",
+          "return": 6.0
+        },
+        {
+          "ticker": "MSCI",
+          "name": "MSCI",
+          "return": 3.7
+        },
+        {
+          "ticker": "FDS",
+          "name": "FactSet",
+          "return": 3.1
+        },
+        {
+          "ticker": "NDAQ",
+          "name": "Nasdaq, Inc.",
+          "return": 2.2
+        },
+        {
+          "ticker": "CME",
+          "name": "CME Group",
+          "return": 2.0
+        }
+      ],
+      "losers": [
+        {
+          "ticker": "COIN",
+          "name": "Coinbase",
+          "return": -14.7
+        },
+        {
+          "ticker": "FISV",
+          "name": "Fiserv",
+          "return": -12.2
+        },
+        {
+          "ticker": "FIS",
+          "name": "Fidelity National Information Services",
+          "return": -6.5
+        },
+        {
+          "ticker": "SYF",
+          "name": "Synchrony Financial",
+          "return": -5.4
+        },
+        {
+          "ticker": "KEY",
+          "name": "KeyCorp",
+          "return": -5.3
+        }
+      ],
+      "n": 76
+    },
+    "Materiales": {
+      "winners": [
+        {
+          "ticker": "NEM",
+          "name": "Newmont",
+          "return": 7.1
+        },
+        {
+          "ticker": "NUE",
+          "name": "Nucor",
+          "return": 6.8
+        },
+        {
+          "ticker": "FCX",
+          "name": "Freeport-McMoRan",
+          "return": 6.5
+        },
+        {
+          "ticker": "STLD",
+          "name": "Steel Dynamics",
+          "return": 4.9
+        },
+        {
+          "ticker": "MOS",
+          "name": "Mosaic Company (The)",
+          "return": 2.8
+        }
+      ],
+      "losers": [
+        {
+          "ticker": "IP",
+          "name": "International Paper",
+          "return": -4.5
+        },
+        {
+          "ticker": "SW",
+          "name": "Smurfit Westrock",
+          "return": -3.6
+        },
+        {
+          "ticker": "LYB",
+          "name": "LyondellBasell",
+          "return": -3.0
+        },
+        {
+          "ticker": "AVY",
+          "name": "Avery Dennison",
+          "return": -2.5
+        },
+        {
+          "ticker": "CRH",
+          "name": "CRH plc",
+          "return": -2.1
+        }
+      ],
+      "n": 24
+    },
+    "Consumo discrecional": {
+      "winners": [
+        {
+          "ticker": "NCLH",
+          "name": "Norwegian Cruise Line Holdings",
+          "return": 9.8
+        },
+        {
+          "ticker": "ULTA",
+          "name": "Ulta Beauty",
+          "return": 4.9
+        },
+        {
+          "ticker": "EXPE",
+          "name": "Expedia Group",
+          "return": 4.7
+        },
+        {
+          "ticker": "RCL",
+          "name": "Royal Caribbean Group",
+          "return": 4.5
+        },
+        {
+          "ticker": "CVNA",
+          "name": "Carvana",
+          "return": 4.4
+        }
+      ],
+      "losers": [
+        {
+          "ticker": "LVS",
+          "name": "Las Vegas Sands",
+          "return": -11.6
+        },
+        {
+          "ticker": "WSM",
+          "name": "Williams-Sonoma, Inc.",
+          "return": -9.2
+        },
+        {
+          "ticker": "ROST",
+          "name": "Ross Stores",
+          "return": -8.6
+        },
+        {
+          "ticker": "DECK",
+          "name": "Deckers Brands",
+          "return": -7.6
+        },
+        {
+          "ticker": "LEN",
+          "name": "Lennar",
+          "return": -7.5
+        }
+      ],
+      "n": 47
+    },
+    "Inmobiliario": {
+      "winners": [
+        {
+          "ticker": "EQIX",
+          "name": "Equinix",
+          "return": 3.0
+        },
+        {
+          "ticker": "HST",
+          "name": "Host Hotels & Resorts",
+          "return": 2.9
+        },
+        {
+          "ticker": "VTR",
+          "name": "Ventas",
+          "return": 2.4
+        },
+        {
+          "ticker": "SBAC",
+          "name": "SBA Communications",
+          "return": 2.3
+        },
+        {
+          "ticker": "CCI",
+          "name": "Crown Castle",
+          "return": 2.0
+        }
+      ],
+      "losers": [
+        {
+          "ticker": "ARE",
+          "name": "Alexandria Real Estate Equities",
+          "return": -8.6
+        },
+        {
+          "ticker": "CSGP",
+          "name": "CoStar Group",
+          "return": -4.3
+        },
+        {
+          "ticker": "CBRE",
+          "name": "CBRE Group",
+          "return": -2.7
+        },
+        {
+          "ticker": "BXP",
+          "name": "BXP, Inc.",
+          "return": -2.4
+        },
+        {
+          "ticker": "WY",
+          "name": "Weyerhaeuser",
+          "return": -2.0
+        }
+      ],
+      "n": 30
+    },
+    "Servicios públicos": {
+      "winners": [
+        {
+          "ticker": "NRG",
+          "name": "NRG Energy",
+          "return": 5.9
+        },
+        {
+          "ticker": "VST",
+          "name": "Vistra Corp.",
+          "return": 5.2
+        },
+        {
+          "ticker": "CNP",
+          "name": "CenterPoint Energy",
+          "return": 4.2
+        },
+        {
+          "ticker": "CEG",
+          "name": "Constellation Energy",
+          "return": 4.2
+        },
+        {
+          "ticker": "SRE",
+          "name": "Sempra",
+          "return": 3.5
+        }
+      ],
+      "losers": [
+        {
+          "ticker": "NI",
+          "name": "NiSource",
+          "return": -1.1
+        },
+        {
+          "ticker": "ES",
+          "name": "Eversource Energy",
+          "return": -1.1
+        },
+        {
+          "ticker": "AEE",
+          "name": "Ameren",
+          "return": -0.9
+        },
+        {
+          "ticker": "CMS",
+          "name": "CMS Energy",
+          "return": -0.7
+        },
+        {
+          "ticker": "EXC",
+          "name": "Exelon",
+          "return": -0.6
+        }
+      ],
+      "n": 30
+    },
+    "Comunicaciones": {
+      "winners": [
+        {
+          "ticker": "TKO",
+          "name": "TKO Group Holdings",
+          "return": 7.6
+        },
+        {
+          "ticker": "LYV",
+          "name": "Live Nation Entertainment",
+          "return": 5.1
+        },
+        {
+          "ticker": "FOXA",
+          "name": "Fox Corporation (Class A)",
+          "return": 4.2
+        },
+        {
+          "ticker": "FOX",
+          "name": "Fox Corporation (Class B)",
+          "return": 4.1
+        },
+        {
+          "ticker": "RDDT",
+          "name": "Reddit",
+          "return": 3.8
+        }
+      ],
+      "losers": [
+        {
+          "ticker": "CMCSA",
+          "name": "Comcast",
+          "return": -6.2
+        },
+        {
+          "ticker": "NFLX",
+          "name": "Netflix",
+          "return": -4.8
+        },
+        {
+          "ticker": "SKYD",
+          "name": "Skydance",
+          "return": -3.2
+        },
+        {
+          "ticker": "APP",
+          "name": "AppLovin",
+          "return": -2.9
+        },
+        {
+          "ticker": "CHTR",
+          "name": "Charter Communications",
+          "return": -2.3
+        }
+      ],
+      "n": 22
+    },
+    "Consumo básico": {
+      "winners": [
+        {
+          "ticker": "SJM",
+          "name": "J.M. Smucker Company (The)",
+          "return": 7.3
+        },
+        {
+          "ticker": "MNST",
+          "name": "Monster Beverage",
+          "return": 6.0
+        },
+        {
+          "ticker": "STZ",
+          "name": "Constellation Brands",
+          "return": 4.5
+        },
+        {
+          "ticker": "BF-B",
+          "name": "Brown–Forman",
+          "return": 4.0
+        },
+        {
+          "ticker": "MO",
+          "name": "Altria",
+          "return": 3.1
+        }
+      ],
+      "losers": [
+        {
+          "ticker": "HRL",
+          "name": "Hormel Foods",
+          "return": -10.7
+        },
+        {
+          "ticker": "GIS",
+          "name": "General Mills",
+          "return": -6.5
+        },
+        {
+          "ticker": "WMT",
+          "name": "Walmart",
+          "return": -4.8
+        },
+        {
+          "ticker": "PEP",
+          "name": "PepsiCo",
+          "return": -3.4
+        },
+        {
+          "ticker": "ADM",
+          "name": "Archer Daniels Midland",
+          "return": -2.7
+        }
+      ],
+      "n": 33
+    },
+    "Energía": {
+      "winners": [
+        {
+          "ticker": "TRGP",
+          "name": "Targa Resources",
+          "return": 11.2
+        },
+        {
+          "ticker": "WMB",
+          "name": "Williams Companies",
+          "return": 8.9
+        },
+        {
+          "ticker": "VLO",
+          "name": "Valero Energy",
+          "return": 8.2
+        },
+        {
+          "ticker": "TPL",
+          "name": "Texas Pacific Land Corporation",
+          "return": 6.4
+        },
+        {
+          "ticker": "OKE",
+          "name": "Oneok",
+          "return": 5.0
+        }
+      ],
+      "losers": [
+        {
+          "ticker": "EQT",
+          "name": "EQT Corporation",
+          "return": -3.2
+        },
+        {
+          "ticker": "EXE",
+          "name": "Expand Energy",
+          "return": -3.1
+        },
+        {
+          "ticker": "SLB",
+          "name": "Schlumberger",
+          "return": -1.8
+        },
+        {
+          "ticker": "HAL",
+          "name": "Halliburton",
+          "return": -1.7
+        },
+        {
+          "ticker": "APA",
+          "name": "APA Corporation",
+          "return": -1.6
+        }
+      ],
+      "n": 21
+    }
+  },
+  "fx_macro": {
+    "fx": [
+      {
+        "name": "Euro",
+        "pair": "EURUSD",
+        "close": 1.0813,
+        "week_return": -1.45
+      },
+      {
+        "name": "Libra esterlina",
+        "pair": "GBPUSD",
+        "close": 1.2966,
+        "week_return": -1.08
+      },
+      {
+        "name": "Yen japonés",
+        "pair": "USDJPY",
+        "close": 160.935,
+        "week_return": 1.04
+      },
+      {
+        "name": "Franco suizo",
+        "pair": "USDCHF",
+        "close": 0.8529,
+        "week_return": 2.2
+      },
+      {
+        "name": "Dólar australiano",
+        "pair": "AUDUSD",
+        "close": 0.662,
+        "week_return": -0.23
+      },
+      {
+        "name": "Dólar canadiense",
+        "pair": "USDCAD",
+        "close": 1.4273,
+        "week_return": 0.2
+      },
+      {
+        "name": "Yuan chino",
+        "pair": "USDCNY",
+        "close": 6.66,
+        "week_return": -0.06
+      },
+      {
+        "name": "Peso mexicano",
+        "pair": "USDMXN",
+        "close": 19.7033,
+        "week_return": 0.0
+      },
+      {
+        "name": "Real brasileño",
+        "pair": "USDBRL",
+        "close": 5.6585,
+        "week_return": 0.15
+      }
+    ],
+    "macro": [
+      {
+        "name": "Oro",
+        "close": 3783.3,
+        "week_return": 3.9
+      },
+      {
+        "name": "Petróleo WTI",
+        "close": 83.15,
+        "week_return": 0.1
+      },
+      {
+        "name": "Bitcoin",
+        "close": 45358.29,
+        "week_return": -24.2
+      },
+      {
+        "name": "VIX (volatilidad)",
+        "close": 21.67,
+        "week_return": -9.0
+      },
+      {
+        "name": "Tasa 10 años EE.UU.",
+        "close": 5.02,
+        "change_bps": 9.0
+      }
+    ],
+    "usd_index_move": 1.2
+  },
+  "fixed_income": {
+    "curve": [
+      {
+        "label": "3 meses",
+        "close": 4.22,
+        "change_bps": 7.0
+      },
+      {
+        "label": "5 años",
+        "close": 4.86,
+        "change_bps": 11.0
+      },
+      {
+        "label": "10 años",
+        "close": 5.02,
+        "change_bps": 9.0
+      },
+      {
+        "label": "30 años",
+        "close": 5.38,
+        "change_bps": 5.0
+      }
+    ],
+    "credit": [
+      {
+        "label": "Investment Grade (LQD)",
+        "close": 103.24,
+        "week_return": -0.73
+      },
+      {
+        "label": "High Yield (HYG)",
+        "close": 76.35,
+        "week_return": -0.34
+      },
+      {
+        "label": "Emergentes (EMB)",
+        "close": 90.05,
+        "week_return": -1.2
+      }
+    ],
+    "slope_10y_3m_bps": 80.0,
+    "slope_change_bps": 2.0
+  },
+  "positioning": {
+    "proxies": [
+      {
+        "label": "Equiponderado - Cap-ponderado",
+        "spread": 0.67
+      },
+      {
+        "label": "Small caps - S&P 500",
+        "spread": 0.77
+      },
+      {
+        "label": "Alta beta - Baja volatilidad",
+        "spread": 4.63
+      },
+      {
+        "label": "Crédito HY - Treasuries largos",
+        "spread": 0.6
+      }
+    ],
+    "volume_note": -29.0
+  },
+  "econ_calendar": {
+    "last_readings": [
+      {
+        "label": "PPI interanual",
+        "period": "2026-10-01",
+        "value": 12.79,
+        "suffix": "%"
+      },
+      {
+        "label": "Nómina no agrícola (var. mensual)",
+        "period": "2026-11-01",
+        "value": -6.0,
+        "suffix": " mil"
+      },
+      {
+        "label": "Tasa de desempleo",
+        "period": "2026-11-01",
+        "value": 4.0,
+        "suffix": "%"
+      },
+      {
+        "label": "Ventas minoristas (m/m)",
+        "period": "2026-10-01",
+        "value": 0.21,
+        "suffix": "%"
+      },
+      {
+        "label": "PBI real (t/t anualizado)",
+        "period": "2026-07-01",
+        "value": 4.3,
+        "suffix": "%"
+      },
+      {
+        "label": "Solicitudes iniciales de desempleo",
+        "period": "2026-11-28",
+        "value": 181.0,
+        "suffix": " mil"
+      },
+      {
+        "label": "Tasa de fondos federales (efectiva)",
+        "period": "2026-12-03",
+        "value": 3.89,
+        "suffix": "%"
+      }
+    ],
+    "upcoming": [
+      {
+        "label": "Decisión FOMC (tasa de interés)",
+        "date": "2026-12-09",
+        "note": "Fecha oficial"
+      },
+      {
+        "label": "Solicitudes iniciales de desempleo",
+        "date": "2026-12-10",
+        "note": "Semanal, todos los jueves salvo feriado"
+      }
+    ]
+  }
+}
